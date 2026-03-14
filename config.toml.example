@@ -4,7 +4,7 @@
 client_id = "seu-client-id"
 client_secret = "seu-client-secret"
 redirect_uri = "http://localhost:8080/callback"
-issuer_url = "https://sso.staging.acesso.gov.br" # URL de Homologação
+issuer_url = "https://sso.staging.acesso.gov.br/" # URL de Homologacao
 
 [rules]
 min_age = 18
