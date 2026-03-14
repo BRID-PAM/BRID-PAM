@@ -1,0 +1,12 @@
+# Exemplo de Configuração BrasilID
+
+[govbr]
+client_id = "seu-client-id"
+client_secret = "seu-client-secret"
+redirect_uri = "http://localhost:8080/callback"
+issuer_url = "https://sso.staging.acesso.gov.br" # URL de Homologação
+
+[rules]
+min_age = 18
+min_level = "silver" # Opcional: bronze, silver, gold. Silver+ é recomendado para a PL 2.628/2022
+allow_fallback = true # Permitir zenity se o navegador falhar

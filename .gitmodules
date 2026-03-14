@@ -1,0 +1,6 @@
+[submodule "libpam_brid"]
+	path = libpam_brid
+	url = git@github.com:BRID-PAM/libpam_brid.git
+[submodule "brid-helper"]
+	path = brid-helper
+	url = git@github.com:BRID-PAM/brid-helper.git

@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "libpam_brid",
+    "brid-helper",
+]
+
+resolver = "2"
